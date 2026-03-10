@@ -58,6 +58,24 @@ Create `EXPLANATION.md` (max 250 words) containing:
 - **Why does your fix solve it?**
 - **One realistic case / edge case your tests still don’t cover**
 
+## Running Tests
+
+### Locally
+
+Requires [Node.js](https://nodejs.org/) (v18+) and npm.
+
+```bash
+npm install
+npm test
+```
+
+### With Docker
+
+```bash
+docker build -t assignment-ts:latest .  # Build the Docker image
+docker run --rm assignment-ts:latest   # Run the tests in a container (removing it after completion) just to keep things clean
+```
+
 ## Submission
 
 - Submit a public GitHub repository URL containing your solution to the Google form link provided.
